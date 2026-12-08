@@ -33,5 +33,32 @@ Tools Used
 - GitHub
 
 Author
+## Module 03 – LLM APIs & Application Development
+
+### Project: AI Chatbot using Gemini API
+
+Technologies: Python, Google Gemini API, Google GenAI SDK, Streamlit.
+
+### Features
+- AI-generated responses
+- Conversation history
+- Model parameter configuration
+- Structured JSON responses
+- API error handling
+- Token optimization
+- Interactive chatbot website
+
+### Run the Application
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Run:
+
+streamlit run app.py
+
+### Internship
+Codomax Generative AI Internship – Module 03
 
 Generative AI Intern
