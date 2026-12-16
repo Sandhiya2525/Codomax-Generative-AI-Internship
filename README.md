@@ -62,3 +62,45 @@ streamlit run app.py
 Codomax Generative AI Internship – Module 03
 
 Generative AI Intern
+
+# Chat With Your Documents – RAG Project
+
+## Codomax Generative AI Internship – Module 04
+
+### Project Overview
+This project demonstrates a Retrieval-Augmented Generation (RAG) system that allows users to ask questions about an uploaded document and receive answers based on its content.
+
+### Technologies Used
+- Python
+- Google Colab
+- Sentence Transformers
+- FAISS
+- Hugging Face Transformers
+- FLAN-T5
+
+### Project Workflow
+1. Document Upload
+2. Text Extraction
+3. Text Chunking
+4. Embedding Generation
+5. Vector Database Creation using FAISS
+6. Relevant Document Retrieval
+7. Answer Generation using FLAN-T5
+
+### Features
+- Extracts text from PDF documents.
+- Converts text into embeddings.
+- Stores embeddings in a FAISS vector database.
+- Retrieves relevant document content.
+- Generates answers using an LLM.
+- Supports question answering based on document content.
+
+### Learning Outcomes
+- Understood Retrieval-Augmented Generation (RAG).
+- Learned embeddings and vector databases.
+- Implemented document processing and retrieval.
+- Connected retrieved context with a language model.
+
+### Internship
+Codomax – Generative AI Internship  
+Module 04: RAG, Embeddings & Vector Databases
