@@ -104,3 +104,36 @@ This project demonstrates a Retrieval-Augmented Generation (RAG) system that all
 ### Internship
 Codomax – Generative AI Internship  
 Module 04: RAG, Embeddings & Vector Databases
+
+# Module 05 – AI Agents, Tools & Automation
+
+## Internship
+Codomax Generative AI Internship
+
+## Project Overview
+This project demonstrates a basic AI agent that understands tasks, selects suitable tools, executes actions, processes results, and responds to users.
+
+## Technologies Used
+- Python
+- FLAN-T5
+- Hugging Face Transformers
+- GitHub API
+- SQLite
+
+## Features
+- LLM-based tool selection
+- Calculator tool
+- GitHub API integration
+- SQLite database memory
+- Agent state management
+- Safety and error handling
+
+## Agent Workflow
+Understand Task → Decide Action → Use Tool → Process Result → Respond
+
+## Learning Outcomes
+- Understanding AI agents and chatbots
+- Tool calling and API integration
+- Agent memory and state management
+- Database operations
+- Agent frameworks, safety, and limitations
