@@ -137,3 +137,112 @@ Understand Task → Decide Action → Use Tool → Process Result → Respond
 - Agent memory and state management
 - Database operations
 - Agent frameworks, safety, and limitations
+# Generative AI Capstone Project
+
+## 1. Project Overview
+
+This project demonstrates an integrated Generative AI application built using Python and Hugging Face Transformers.
+
+The application combines a Large Language Model (LLM), Prompt Engineering, Retrieval-Augmented Generation (RAG), FAISS vector search, Python tools, and an AI agent with an interactive Gradio interface.
+
+The project was developed as part of the **Codomax Generative AI Internship – Module 06**.
+
+## 2. Technologies Used
+
+- Python
+- Google Colab
+- Hugging Face Transformers
+- FLAN-T5 Base
+- Sentence Transformers
+- FAISS
+- Gradio
+- NumPy
+
+## 3. Key Features
+
+### 3.1 LLM Integration
+Uses the `google/flan-t5-base` language model locally to understand prompts and generate responses.
+
+### 3.2 Prompt Engineering
+Uses structured prompts with clear instructions to generate relevant and understandable answers.
+
+### 3.3 Retrieval-Augmented Generation (RAG)
+- Stores knowledge documents in a knowledge base.
+- Converts documents into numerical embeddings using Sentence Transformers.
+- Uses FAISS for similarity-based document retrieval.
+- Provides retrieved context to the language model to generate answers.
+
+### 3.4 Python Tools
+The application includes two tools:
+
+- **Calculator:** Performs mathematical calculations.
+- **Knowledge Search:** Retrieves relevant information from the knowledge base.
+
+### 3.5 AI Agent
+The AI agent analyses the user's task, selects an appropriate tool, executes it, and returns the result.
+
+### 3.6 Interactive User Interface
+Uses Gradio to provide a simple interface where users can enter questions or calculations and receive AI-generated responses.
+
+## 4. System Architecture
+
+The application follows this workflow:
+
+1. User enters a question or task.
+2. Gradio receives the input.
+3. The AI agent analyses the task.
+4. The agent selects the appropriate tool.
+5. The selected tool executes the task.
+6. For knowledge questions, relevant documents are retrieved using FAISS.
+7. Retrieved context is passed to FLAN-T5.
+8. The application displays the final response.
+
+Refer to `architecture.png` for the system architecture diagram.
+
+## 5. Project Structure
+
+```text
+Module-06-GenAI-Capstone/
+│
+├── Codomax_Module_06_GenAI_Capstone.ipynb
+├── README.md
+└── architecture.png
+```
+
+## 6. How to Run the Project
+
+1. Open `Codomax_Module_06_GenAI_Capstone.ipynb` in Google Colab.
+2. Install the required Python libraries.
+3. Import the necessary modules.
+4. Load the FLAN-T5 language model.
+5. Create the knowledge base and FAISS index.
+6. Initialize the Python tools and AI agent.
+7. Run the Gradio interface cell.
+8. Enter a question or calculation to interact with the application.
+
+## 7. Sample Test Cases
+
+| User Input | Expected Function |
+|---|---|
+| Explain Generative AI | Knowledge Search |
+| What is Retrieval-Augmented Generation? | Knowledge Search |
+| Calculate 25 * 4 + 10 | Calculator |
+
+## 8. LLM Implementation Note
+
+This project currently uses the locally loaded Hugging Face `google/flan-t5-base` model for text generation.
+
+A hosted external LLM API is not integrated in this implementation.
+
+## 9. Project Deliverables
+
+- Python Jupyter Notebook
+- README documentation
+- System architecture diagram
+- Interactive Gradio application
+
+## 10. Project Status
+
+Core capstone components have been integrated and tested.
+
+**Developed as part of the Codomax Generative AI Internship – Module 06.**
